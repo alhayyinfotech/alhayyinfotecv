@@ -268,6 +268,7 @@ input[type=range]{width:100%;accent-color:var(--sky);min-height:44px;padding:0;b
 .rlist li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
 .rlist li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--wa) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12 4 4 8-8' fill='none' stroke='%2305310f' stroke-width='3'/%3E%3C/svg%3E") center/12px no-repeat}
 .tiny{font-size:13px;color:#4d5d78;margin:12px 0 0}
+.dl{margin-top:24px;display:flex;justify-content:center}
 /* packages */
 .pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
 .pkg{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:20px;border:1px solid var(--line);background:var(--card);transition:transform .3s,box-shadow .3s}
@@ -338,6 +339,7 @@ nav.open .menuBtn span:nth-child(3){top:23px;transform:rotate(-45deg)}
   <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></g></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></g></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></g></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 11h3v10h5v-6h4v6h5V11h3Z"/></symbol>
   <symbol id="i-office" viewBox="0 0 24 24"><path fill="currentColor" d="M4 21V3h10v5h6v13h-7v-4h-2v4Zm3-15v2h2V6Zm4 0v2h2V6ZM7 10v2h2v-2Zm4 0v2h2v-2Zm5 2v2h2v-2Zm-9 2v2h2v-2Zm4 0v2h2v-2Z"/></symbol>
   <symbol id="i-biz" viewBox="0 0 24 24"><path fill="currentColor" d="M9 3h6a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3V5a2 2 0 0 1 2-2Zm0 4h6V5H9Z"/></symbol>
@@ -431,6 +433,7 @@ nav.open .menuBtn span:nth-child(3){top:23px;transform:rotate(-45deg)}
   <div class="wrap">
     <div class="head"><p class="kicker">Our services in Thiruvarur</p><h2>Complete IT solutions under one roof</h2><p>CCTV camera installation, networking, WiFi and IT support for homes, offices and businesses in Thiruvarur. From a single camera at home to a full office network, we plan, install and maintain it so you can stay secure and stay connected.</p></div>
     <div class="grid" id="svcGrid"></div>
+    <div class="dl"><a class="btn ghost" href="alhayy-services-leaflet.pdf" download target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-down"/></svg>Download service leaflet (PDF)</a></div>
   </div>
 </section>
 
@@ -546,6 +549,7 @@ nav.open .menuBtn span:nth-child(3){top:23px;transform:rotate(-45deg)}
         <li><span class="ico"><svg><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:alhayyinfotech2@gmail.com">alhayyinfotech2@gmail.com</a></div></li>
         <li><span class="ico"><svg><use href="#i-pin"/></svg></span><div><small>Address</small><address style="font-style:normal"><a href="https://www.google.com/maps/search/?api=1&amp;query=KTR+Estate+Vijayapuram+Thiruvarur" target="_blank" rel="noopener">KTR Estate, Vijayapuram, Thiruvarur, Tamil Nadu 610001</a></address></div></li>
         <li><span class="ico"><svg><use href="#i-ig"/></svg></span><div><small>Instagram</small><a href="https://instagram.com/al_hayy_infotech" target="_blank" rel="noopener">@al_hayy_infotech</a></div></li>
+        <li><span class="ico"><svg><use href="#i-down"/></svg></span><div><small>Service leaflet</small><a href="alhayy-services-leaflet.pdf" download target="_blank" rel="noopener">Download PDF (12 pages)</a></div></li>
       </ul>
     </div>
     <form id="enq" novalidate>

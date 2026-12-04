@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://syedabu675.github.io/Alhayyinfotech/sitemap.xml
+Sitemap: https://alhayyinfotech.github.io/sitemap.xml
